@@ -1,0 +1,1 @@
+The ultrasonic sensor will detect the distance between object and the sensor. The logic of mouse clicking implemented by ultrasonic sensor is that if the finger is close to the sensor, it will trigger the click. It works fine and will work at any time anywhere. (I was thinking about photoresistor before, but photoresistor will not work at dark place or at night.
