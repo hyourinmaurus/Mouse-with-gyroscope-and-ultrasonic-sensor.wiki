@@ -15,7 +15,7 @@
 * [[circuit]]
 
 **Demo**
-*video
+* [[video]]
 
 **cite**
 * [[Source]]
