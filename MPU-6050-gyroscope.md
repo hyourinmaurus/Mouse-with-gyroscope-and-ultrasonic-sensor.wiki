@@ -5,7 +5,7 @@ Gyro y is used as the x coordinate of the cursor and Gyro x is used as the y coo
 #include <Wire.h>
 #include <I2Cdev.h>  
 ```
-** //the library is included in the code**
+**//the library is included in the code**
 ```
 #include <MPU6050.h> 
 ```
@@ -26,7 +26,7 @@ mpu.setFullScaleGyroRange(MPU6050_GYRO_FS_500);
 ```
 for (int cal_int = 0; cal_int < 2000 ; cal_int ++){                 
 ```
-** //calibrate the gyro by find the offset**
+**//calibrate the gyro by find the offset**
 ```
 mpu.getMotion6(&ax, &ay, &az, &gx, &gy, &gz);
     gyro_x_cal += gx;                                              
@@ -45,7 +45,7 @@ void loop() {
  mpu.getMotion6(&ax, &ay, &az, &gx, &gy, &gz);
 gx -= gyro_x_cal;                    
 ```
-** //get rid of the offset **                         
+** //get rid of the offset**                         
 ```
   gy -= gyro_y_cal;                                                
   gz -= gyro_z_cal; 
