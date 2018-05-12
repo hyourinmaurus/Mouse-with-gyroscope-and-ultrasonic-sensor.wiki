@@ -51,3 +51,4 @@ gx -= gyro_x_cal;
   gz -= gyro_z_cal; 
 }
 ``` 
+### How to get angles
