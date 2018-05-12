@@ -22,7 +22,7 @@ mpu.setFullScaleAccelRange(MPU6050_ACCEL_FS_8);
 ```
 mpu.setFullScaleGyroRange(MPU6050_GYRO_FS_500); 
 ```
-**//Setting the gyro to full scale +/- 500deg./s **
+**//Setting the gyro to full scale +/- 500deg./s**
 ```
 for (int cal_int = 0; cal_int < 2000 ; cal_int ++){                 
 ```
@@ -45,7 +45,7 @@ void loop() {
  mpu.getMotion6(&ax, &ay, &az, &gx, &gy, &gz);
 gx -= gyro_x_cal;                    
 ```
-** //get rid of the offset**                         
+**//get rid of the offset**                        
 ```
   gy -= gyro_y_cal;                                                
   gz -= gyro_z_cal; 
