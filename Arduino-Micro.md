@@ -5,6 +5,8 @@ ATmega32U4 chip will allow library of Mouse.h which is the simplest way to make 
 ### code allowed by micro
 #include Mouse.h;
 
+//library which allow PC to trade board as mouse
+
 Mouse.click();
 
 //generate clicks change, the parameter will decide if the click is right click or left click. default is left click.
