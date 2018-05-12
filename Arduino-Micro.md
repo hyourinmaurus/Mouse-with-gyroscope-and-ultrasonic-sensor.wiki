@@ -9,7 +9,7 @@ ATmega32U4 chip will allow library of Mouse.h which is the simplest way to make 
 
 Mouse.click();
 
-//generate clicks change, the parameter will decide if the click is right click or left click. default is left click.
+//generate clicks, change the parameter will decide if the click is right click or left click. default is left click.
 
 Mouse.move(x,y);
 
